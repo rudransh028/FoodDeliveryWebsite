@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Food Delivery</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Food Delivery Website</h1>
+
+<div class="user">
+
+<h2>User Details</h2>
+
+<input id="name" placeholder="Enter Name">
+
+<input id="address" placeholder="Enter Address">
+
+<button onclick="login()">Continue</button>
+
+</div>
+
+<div id="website" style="display:none;">
+
+<h2>Restaurants</h2>
+
+<input id="search" placeholder="Search Restaurant" onkeyup="searchRestaurant()">
+
+<div class="restaurant">
+
+<h3>Pizza Hut</h3>
+
+<p>⭐4.5 | 3 km | 25 mins</p>
+
+<button onclick="menu('Pizza Hut')">View Menu</button>
+
+</div>
+
+<div class="restaurant">
+
+<h3>Burger King</h3>
+
+<p>⭐4.2 | 2 km | 20 mins</p>
+
+<button onclick="menu('Burger King')">View Menu</button>
+
+</div>
+
+<div id="menu"></div>
+
+<h2 id="total">Total ₹0</h2>
+
+<button onclick="checkout()">Checkout</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
