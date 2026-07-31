@@ -53,6 +53,10 @@ app.get("/api/visits", async (req, res) => {
 
 const PORT = process.env.PORT || 3000;
 
+app.get("/", (req, res) => {
+    res.send("Server Working");
+});
+
 app.listen(PORT, () => {
     console.log("Server Running on Port " + PORT);
 });
